@@ -68,5 +68,6 @@ http://web.utk.edu/~wfeng1/html/algsummary.html
 
 
 # Data Viz
-![Data visualization](http://img.labnol.org/di/data-chart-type.png)
+![Data visualization](http://img.labnol.org/di/data-chart-type.png)  
+http://www.datavizcatalogue.com/
  
