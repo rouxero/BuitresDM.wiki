@@ -56,15 +56,16 @@ Mas libros para tener a mano.
 |Regresión Logística	| Ampliamente utilizada en Modelos de Scoring,  específicamente en análisis de riesgos, sector crediticio  y en Argentina lo utiliza el VERAZ.  Genera modelos de predicción basados en la  probabilidad que suceda un evento, ajustando los datos  a la función logística.|
 
 ![Algoritmos](http://web.utk.edu/~wfeng1/html/_images/mlalgs.png)
-### Text Mining  
+http://web.utk.edu/~wfeng1/html/algsummary.html
 
+### Text Mining  
 [Tutoriales introductorios]( http://vancouverdata.blogspot.com.ar/2010/11/text-analytics-with-rapidminer-loading.html)
 
 
 
 
 
-http://web.utk.edu/~wfeng1/html/algsummary.html
+
 
 # Data Viz
 ![Data visualization](http://img.labnol.org/di/data-chart-type.png)
